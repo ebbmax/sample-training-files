@@ -78,9 +78,53 @@ SI.init({
     name: "Product Detail",
     isMatch: () => window.location.pathname.includes("/p/"),
     interaction: {
+      name: SI.CatalogObjectInteractionName.ViewCatalogObject,
+      catalogObject: {
+        type: "Product",
+        id: sku(),
+        attributes: {
+          Name: productname(),
+          Price: price(),
+          Description: description(),
+          Size: size()
+        }
+      }
+    },
+    listeners: [listener("click", "#main div.js-main-content.pdp > div.product-details > div.product-details__container > div.product-details__row > div.product-details__content > div.product-details__outer > div.product-details__inner > div.product-details__text > div.product-details__ctas > div.product-ctas-wrapper > form.js-addToBag > ul.form-buttons > li.form-buttons__item > p > #pos-cnc-btn", () => {
+      sendEvent({
+        interaction: {
+          name: SI.CartInteractionName.AddToCart,
+          lineItem: {
+            catalogObjectType: "Product",
+            catalogObjectId: sku()
+          }
+        }
+      });
+    })]
+  }, {
+    name: "Checkout",
+    isMatch: () => window.location.pathname === "/us/checkout",
+    interaction: {
       name: "Page View",
       eventType: "userEngagement"
-    }
+    },
+    listeners: [listener("click", "#btnSignIn", () => {
+      sendEvent({
+        interaction: {
+          name: SI.OrderInteractionName.Purchase,
+          order: {
+            id: orderid(),
+            totalValue: ordertotal(),
+            lineItems: cashDom("#main div.js-main-content.cart > div.customer.customer--small > div.customer__section > div.customer__content.is-narrow > div.product-overview.is-bottom-only > ol.cart-product-list > li.js-cartItem.js-cartItem-standard > article.cart-product.is-normal").map((index, el) => {
+              const $item = cashDom(el);
+              return {
+                catalogObjectType: "Product"
+              };
+            }).get()
+          }
+        }
+      });
+    })]
   }];
   const sitemapConfig = {
     global: global,
