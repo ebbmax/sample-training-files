@@ -49,8 +49,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -183,8 +183,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -281,8 +281,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -415,8 +415,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -531,8 +531,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -671,8 +671,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
@@ -787,8 +787,8 @@
           "isDataRequired": false
         },
         {
-          "masterLabel": "Personalization",
-          "developerName": "personalization",
+          "masterLabel": "PersonalizationContentId",
+          "developerName": "personalizationContentId",
           "dataType": "Text",
           "isDataRequired": false
         },
