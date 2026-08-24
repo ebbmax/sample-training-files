@@ -96,7 +96,10 @@ SI.init({
           name: SI.CartInteractionName.AddToCart,
           lineItem: {
             catalogObjectType: "Product",
-            catalogObjectId: sku()
+            catalogObjectId: sku(),
+            price: 1.00,
+            quantity: 1,
+            currency: "usd"
           }
         }
       });
